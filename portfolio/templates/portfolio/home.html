@@ -54,6 +54,12 @@ nav{white-space:normal;overflow:visible;padding:8px 6px}
 .nav-links.open{display:block}
 .nav-links a{display:block;padding:11px 14px;margin:0;font-size:15px;border-top:1px solid rgba(255,255,255,.12)}
 }
+
+.project-card{border:1px solid #d7e8dc;border-left:6px solid #00a651;background:#f8fbf9;border-radius:12px;padding:18px;box-shadow:0 3px 10px rgba(0,0,0,.06)}
+.project-card h3{color:#0d1b2a;margin-top:0;line-height:1.35}
+.project-card summary{cursor:pointer;font-weight:bold;color:#007a3d;padding:10px 0}
+.status{display:inline-block;background:#fff3cd;color:#7a5a00;padding:4px 10px;border-radius:20px;font-weight:bold;font-size:13px}
+@media(max-width:700px){.project-card{padding:15px}}
 </style></head><body>
 <nav><button class="menu-btn" onclick="toggleMenu()">☰ Menu</button><div class="nav-links" id="navLinks">
 <a href="#top">Home</a><a href="#about-me">About</a><a href="#education">Education</a><a href="#technical-skills">Skills</a><a href="#projects">Projects</a><a href="#achievements-and-certifications">Achievements</a><a href="#experience">Experience</a><a href="#contact-me">Contact</a>
@@ -101,13 +107,13 @@ nav{white-space:normal;overflow:visible;padding:8px 6px}
 <h3>5. Networking and IT Support</h3><ul><li>Computer networking fundamentals</li><li>Network configuration basics</li><li>Hardware and software installation</li><li>Basic system maintenance</li></ul>
 <h3>6. Development Tools</h3><ul><li>Visual Studio Code</li><li>Git and GitHub</li><li>Termux</li><li>Django development environment</li></ul>
 </section>
-<section id="projects"><h2>05. Projects</h2>
+<section id="projects"><h2>05. Projects</h2><div class="project-card">
 <h3>PROJECT 01: RONGO UNIVERSITY STUDENT PORTAL</h3>
 <p><b>Project Type:</b> Individual Web Development Project<br>
 <b>Role:</b> Project Initiator and Sole Developer<br>
-<b>Technologies:</b> Python, Django, MySQL, HTML, CSS and JavaScript<br>
-<b>Development Environment:</b> Termux<br>
-<b>Status:</b> In Development</p>
+<b>Technologies:</b><br><span class="skill">Python</span><span class="skill">Django</span><span class="skill">MySQL</span><span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">JavaScript</span><br>
+<b>Development Environment:</b> Termux<br><p><a class="btn" href="https://github.com/Quinton-1234" target="_blank">View My GitHub</a></p>
+<b>Status:</b> <span class="status">In Development</span></p>
 <p>The Rongo University Student Portal is a web-based information management system that I initiated and developed independently to improve the delivery of academic services and simplify interactions between students and university administration.</p>
 <p>The system aims to provide a centralized platform where students can access academic services, submit requests, monitor application progress and communicate with university administrators.</p>
 <details><summary><b>Read Full Project Details</b></summary>
@@ -120,7 +126,7 @@ nav{white-space:normal;overflow:visible;padding:8px 6px}
 <h4>Skills Acquired</h4><ul><li>Full-stack web development.</li><li>Database design and management.</li><li>Django framework development.</li><li>System analysis and design.</li><li>Problem-solving and troubleshooting.</li><li>Independent project management.</li><li>User interface design.</li></ul>
 <h4>Project Outcome</h4><p>The project provides a foundation for a centralized university management platform. It demonstrates my ability to identify real-world problems, develop technical solutions and independently undertake software development projects.</p>
 <h4>Future Improvements</h4><ul><li>Complete all system modules.</li><li>Integrate an AI academic chatbot.</li><li>Strengthen security and data protection.</li><li>Improve mobile and tablet responsiveness.</li><li>Conduct comprehensive system testing.</li><li>Deploy the system for online accessibility.</li></ul>
-</details>
+</details></div>
 </section>
 <section id="achievements-and-certifications"><h2>06. Achievements and Certifications</h2>
 <h3>Achievements</h3>
