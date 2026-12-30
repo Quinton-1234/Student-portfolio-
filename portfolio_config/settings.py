@@ -140,3 +140,5 @@ EMAIL_BACKEND = (
     if EMAIL_HOST_USER else
     'django.core.mail.backends.console.EmailBackend'
 )
+
+RESEND_API_KEY = os.environ.get('RESEND_API_KEY', '')
