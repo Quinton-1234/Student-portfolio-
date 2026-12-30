@@ -1,0 +1,13 @@
+import pathlib
+p=pathlib.Path("portfolio/templates/portfolio/home.html")
+t=p.read_text()
+t=t.replace("YOUR FULL NAME","Quinton Wafula")
+t=t.replace("<p><b>Name:</b> [Your Full Name]</p>","<p><b>Name:</b> Quinton Wafula</p>")
+t=t.replace("<p><b>Email:</b> [Your Professional Email Address]</p>",'<p><b>Email:</b> <a href="mailto:qwintonwafula@gmail.com">qwintonwafula@gmail.com</a></p>')
+t=t.replace("<p><b>Phone:</b> [Your Phone Number]</p>\n","")
+t=t.replace("<p><b>Location:</b> Kenya</p>","<p><b>Location:</b> Kitale, Kenya</p>")
+t=t.replace("<p><b>GitHub:</b> [Your GitHub Profile Link]</p>",'<p><b>GitHub:</b> <a href="https://github.com/Quinton-1234" target="_blank">github.com/Quinton-1234</a></p>')
+t=t.replace("<p><b>LinkedIn:</b> [Your LinkedIn Profile Link]</p>\n","")
+t=t.replace("<p><b>Portfolio:</b> [Your Website URL]</p>\n","")
+p.write_text(t)
+print("identity updated")
