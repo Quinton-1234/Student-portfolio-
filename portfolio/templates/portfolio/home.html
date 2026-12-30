@@ -60,6 +60,20 @@ nav{white-space:normal;overflow:visible;padding:8px 6px}
 .project-card summary{cursor:pointer;font-weight:bold;color:#007a3d;padding:10px 0}
 .status{display:inline-block;background:#fff3cd;color:#7a5a00;padding:4px 10px;border-radius:20px;font-weight:bold;font-size:13px}
 @media(max-width:700px){.project-card{padding:15px}}
+
+footer{background:#0d1b2a;color:white;margin-top:25px;padding:32px 20px 22px}
+.footer-inner{max-width:1000px;margin:auto}
+.footer-inner h2{color:white;border:0;margin:0 0 4px}
+.footer-role{color:#00c853;font-weight:bold;font-size:13px;letter-spacing:1px}
+.footer-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;border-top:1px solid rgba(255,255,255,.18);margin-top:20px;padding-top:20px}
+.footer-grid h3{margin-top:0}
+.footer-grid a{color:white;text-decoration:none;display:block;margin:8px 0}
+.footer-grid a:hover{color:#00c853}
+.socials{border-top:1px solid rgba(255,255,255,.18);margin-top:20px;padding-top:18px}
+.socials a{display:inline-block;background:#1b2f47;color:white;text-decoration:none;padding:10px 16px;margin:4px 4px 4px 0;border-radius:10px;font-weight:bold}
+.socials a:hover{background:#00a651}
+.copyright{text-align:center;color:#c7d0da;border-top:1px solid rgba(255,255,255,.18);margin-top:20px;padding-top:18px;font-size:14px}
+@media(max-width:500px){.footer-grid{gap:12px}.footer-grid a{font-size:14px;word-break:break-word}}
 </style></head><body>
 <nav><button class="menu-btn" onclick="toggleMenu()">☰ Menu</button><div class="nav-links" id="navLinks">
 <a href="#top">Home</a><a href="#about-me">About</a><a href="#education">Education</a><a href="#technical-skills">Skills</a><a href="#projects">Projects</a><a href="#achievements-and-certifications">Achievements</a><a href="#experience">Experience</a><a href="#contact-me">Contact</a>
@@ -168,6 +182,31 @@ nav{white-space:normal;overflow:visible;padding:8px 6px}
 <h3>Get In Touch</h3>
 <p>Have a project, opportunity, or question? I would be happy to hear from you. Let's connect and explore how technology can create meaningful solutions.</p>
 </section>
+
+<footer>
+<div class="footer-inner">
+<h2>QUINTON WAFULA</h2>
+<div class="footer-role">IT STUDENT | DJANGO DEVELOPER | TECH ENTHUSIAST</div>
+<p><b>Building innovative digital solutions through technology, creativity and problem-solving.</b></p>
+<div class="footer-grid">
+<div><h3>Quick Links</h3>
+<a href="#top">Home</a><a href="#about-me">About Me</a><a href="#projects">Projects</a><a href="#technical-skills">Skills</a><a href="#contact-me">Contact</a>
+</div>
+<div><h3>Get in Touch</h3>
+<a href="mailto:qwintonwafula@gmail.com">qwintonwafula@gmail.com</a>
+<a href="tel:+254141337345">0141337345</a>
+<p>Kitale, Kenya</p>
+</div>
+</div>
+<div class="socials"><h3>Connect With Me</h3>
+<a href="https://github.com/Quinton-1234" target="_blank">GitHub</a>
+<a href="https://wa.me/254141337345" target="_blank">WhatsApp</a>
+<a href="mailto:qwintonwafula@gmail.com">Email</a>
+<a href="#top">↑ Back to Top</a>
+</div>
+<div class="copyright">© 2026 Quinton Wafula. All Rights Reserved.<br><br>Designed &amp; Developed by Quinton Wafula</div>
+</div>
+</footer>
 <script>
 function toggleMenu(){document.getElementById('navLinks').classList.toggle('open')}
 document.querySelectorAll('.nav-links a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('navLinks').classList.remove('open')})});
