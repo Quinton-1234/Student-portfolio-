@@ -54,8 +54,8 @@ Python · Django · MySQL · HTML & CSS · JavaScript · Git & GitHub
 
 ## Run Locally
 
-    git clone https://github.com/Quinton-1234/wafula-portfolio.git
-    cd wafula-portfolio
+    git clone https://github.com/Quinton-1234/Student-portfolio-.git
+    cd Student-portfolio-
     pip install -r requirements.txt
     python manage.py migrate
     python manage.py runserver
