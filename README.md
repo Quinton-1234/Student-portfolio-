@@ -54,14 +54,12 @@ Python · Django · MySQL · HTML & CSS · JavaScript · Git & GitHub
 
 ## Run Locally
 
-```bash
-git clone https://github.com/Quinton-1234/wafula-portfolio.git
-cd wafula-portfolio
-pip install -r requirements.txt
-python manage.py migrate
-python manage.py runserver
-✓✓✓
-’Then open http://127.0.0.1:8000
+    git clone https://github.com/Quinton-1234/wafula-portfolio.git
+    cd wafula-portfolio
+    pip install -r requirements.txt
+    python manage.py migrate
+    python manage.py runserver
+Then open http://127.0.0.1:8000
 
 ## Contact
 
