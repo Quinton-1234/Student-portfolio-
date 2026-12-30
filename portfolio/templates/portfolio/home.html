@@ -1,0 +1,128 @@
+{% load static %}
+<!DOCTYPE html>
+<html><head><title>My IT Student Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{font-family:Arial;margin:0;background:#f4f6f8;color:#222}
+header{background:#0d1b2a;color:white;text-align:center;padding:40px 20px}
+header img{width:160px;height:160px;border-radius:50%;object-fit:cover;border:4px solid #00a651}
+.btn{display:inline-block;background:#00a651;color:white;padding:12px 20px;margin:8px;border-radius:8px;text-decoration:none}
+.btn2{background:white;color:#0d1b2a}
+section{background:white;margin:15px;padding:20px;border-radius:12px}
+h2{color:#0d1b2a;border-bottom:3px solid #00a651;padding-bottom:8px}
+.skill{display:inline-block;background:#e8f5e9;padding:8px 12px;margin:5px;border-radius:20px}
+
+nav{position:sticky;top:0;z-index:100;background:#0d1b2a;padding:12px 8px;overflow-x:auto;white-space:nowrap;text-align:center}
+nav a{color:white;text-decoration:none;font-weight:bold;margin:0 10px;font-size:14px}
+nav a:hover{color:#00c853}
+html{scroll-behavior:smooth}
+section{scroll-margin-top:55px}
+</style></head><body>
+<nav>
+<a href="#top">Home</a><a href="#about-me">About</a><a href="#education">Education</a><a href="#technical-skills">Skills</a><a href="#projects">Projects</a><a href="#achievements-and-certifications">Achievements</a><a href="#experience">Experience</a><a href="#contact-me">Contact</a>
+</nav>
+<header id="top">
+<img src="{% static 'portfolio/quinton2.jpg' %}" alt="Quinton Wafula">
+<h1>Quinton Wafula</h1>
+<h3>Information Technology Student | Web Developer</h3>
+<h2 style="color:white;border:none">Welcome to My IT Student Portfolio</h2>
+<p>Welcome to my personal portfolio, a digital platform dedicated to showcasing my journey, skills, achievements, and development as an Information Technology student.</p>
+<p>I am an enthusiastic and innovative IT student passionate about technology, software development, database management, networking, and emerging technological solutions.</p>
+<p>This portfolio provides an overview of my academic background, technical competencies, practical projects, certifications, and professional interests. It also demonstrates my ability to apply theoretical knowledge to real-world challenges through technology.</p>
+<p>My goal is to continuously develop my technical expertise, embrace innovation, solve problems, and contribute to the advancement of technology through creative and effective solutions.</p>
+<p><b>Explore my portfolio and discover my journey in the world of Information Technology.</b></p>
+<a class="btn" href="{% static 'portfolio/Quinton_Wafula_CV.pdf' %}" download>Download CV</a>
+<a class="btn btn2" href="#projects">View Projects</a>
+</header>
+<section id="about-me"><h2>02. About Me</h2>
+<p>I am a passionate and dedicated Information Technology student at Rongo University with a strong interest in technology, software development, web design, database management, and artificial intelligence.</p>
+<p>I am enthusiastic about learning new technologies, solving real-world problems, and developing innovative digital solutions that make work easier and more efficient.</p>
+<p>I have a growing interest in web development using technologies such as Python, Django, HTML, CSS, JavaScript, and MySQL. I am also passionate about exploring how artificial intelligence can improve education, communication, and information management.</p>
+<p>My goal is to become a skilled IT professional, continuously improve my technical abilities, and contribute to technological advancement through creativity, innovation, and teamwork.</p>
+<p><i>"Learning today, innovating tomorrow, and building solutions for the future."</i></p>
+</section>
+<section id="education"><h2>03. Education</h2>
+<h3>Bachelor of Science in Information Technology (BIT)</h3>
+<p><b>Rongo University</b><br>2026 - Present</p>
+<p>Currently pursuing a degree in Information Technology, developing knowledge and practical skills in computer programming, database management, web development, networking, and information systems.</p>
+<h4>Relevant Areas of Study</h4>
+<ul>
+<li>Introduction to Information Technology</li>
+<li>Programming Fundamentals</li>
+<li>Database Management Systems</li>
+<li>Mathematics for IT</li>
+<li>Computer Networks</li>
+<li>Web Development</li>
+<li>Operating Systems</li>
+</ul>
+</section>
+<section id="technical-skills"><h2>04. Technical Skills</h2>
+<h3>1. Programming</h3><ul><li>Python programming</li><li>Django framework</li><li>Basic Java programming</li><li>HTML and CSS</li></ul>
+<h3>2. Web Development</h3><ul><li>Website design and development</li><li>Responsive web design</li><li>Front-end and back-end development</li><li>User interface design</li></ul>
+<h3>3. Database Management</h3><ul><li>MySQL database management</li><li>MariaDB</li><li>Database creation and configuration</li><li>Data storage and retrieval</li></ul>
+<h3>4. Computer Applications</h3><ul><li>Microsoft Word</li><li>Microsoft Excel</li><li>Microsoft PowerPoint</li><li>Computer troubleshooting</li></ul>
+<h3>5. Networking and IT Support</h3><ul><li>Computer networking fundamentals</li><li>Network configuration basics</li><li>Hardware and software installation</li><li>Basic system maintenance</li></ul>
+<h3>6. Development Tools</h3><ul><li>Visual Studio Code</li><li>Git and GitHub</li><li>Termux</li><li>Django development environment</li></ul>
+</section>
+<section id="projects"><h2>05. Projects</h2>
+<h3>PROJECT 01: RONGO UNIVERSITY STUDENT PORTAL</h3>
+<p><b>Project Type:</b> Individual Web Development Project<br>
+<b>Role:</b> Project Initiator and Sole Developer<br>
+<b>Technologies:</b> Python, Django, MySQL, HTML, CSS and JavaScript<br>
+<b>Development Environment:</b> Termux<br>
+<b>Status:</b> In Development</p>
+<p>The Rongo University Student Portal is a web-based information management system that I initiated and developed independently to improve the delivery of academic services and simplify interactions between students and university administration.</p>
+<p>The system aims to provide a centralized platform where students can access academic services, submit requests, monitor application progress and communicate with university administrators.</p>
+<details><summary><b>Read Full Project Details</b></summary>
+<h4>Project Objectives</h4><ul><li>To digitize university academic services.</li><li>To simplify student administration and academic processes.</li><li>To improve communication between students and administrators.</li><li>To provide convenient access to student academic information.</li><li>To enhance efficiency, accountability and transparency in university operations.</li><li>To explore the integration of Artificial Intelligence into academic support services.</li></ul>
+<h4>Student Portal</h4><ul><li>Student registration and authentication.</li><li>Student dashboard.</li><li>Academic requisition.</li><li>Student clearance.</li><li>Supervisor nomination.</li><li>Thesis management and progress tracking.</li><li>AI-powered academic assistance.</li></ul>
+<h4>Administrator Portal</h4><ul><li>Administrative dashboard.</li><li>Student records management.</li><li>Academic requisition approval.</li><li>Clearance management.</li><li>Supervisor nomination management.</li><li>Thesis application monitoring.</li><li>Search students using registration numbers.</li><li>Bulk approval of eligible student requests.</li></ul>
+<h4>Technologies and Tools Used</h4><ul><li>Python: Main programming language.</li><li>Django: Backend web development framework.</li><li>MySQL: Database management system.</li><li>HTML: Webpage structure.</li><li>CSS: User interface styling and responsiveness.</li><li>JavaScript: Interactive website functionality.</li><li>Termux: Mobile development environment.</li></ul>
+<h4>My Role and Responsibilities</h4><p>As the sole developer, I independently undertook: identifying the problem and establishing the project concept, planning and designing the system architecture, developing the website structure and user interface, configuring the database, developing backend functionality, designing student and administrator dashboards, planning academic service workflows, working on system security and authentication, and testing and improving system functionality.</p>
+<h4>Challenges Encountered</h4><p>During development, I encountered challenges involving database configuration, Django project setup, authentication implementation and system integration. I addressed these challenges through independent research, practical experimentation and continuous learning.</p>
+<h4>Skills Acquired</h4><ul><li>Full-stack web development.</li><li>Database design and management.</li><li>Django framework development.</li><li>System analysis and design.</li><li>Problem-solving and troubleshooting.</li><li>Independent project management.</li><li>User interface design.</li></ul>
+<h4>Project Outcome</h4><p>The project provides a foundation for a centralized university management platform. It demonstrates my ability to identify real-world problems, develop technical solutions and independently undertake software development projects.</p>
+<h4>Future Improvements</h4><ul><li>Complete all system modules.</li><li>Integrate an AI academic chatbot.</li><li>Strengthen security and data protection.</li><li>Improve mobile and tablet responsiveness.</li><li>Conduct comprehensive system testing.</li><li>Deploy the system for online accessibility.</li></ul>
+</details>
+</section>
+<section id="achievements-and-certifications"><h2>06. Achievements and Certifications</h2>
+<h3>Achievements</h3>
+<p>As an Information Technology student, I have made progress in developing my technical knowledge and practical skills through academic learning and independent project development.</p>
+<p>My key achievements include:</p>
+<ol>
+<li><b>Student Portal Development:</b> Successfully initiated and developed an individual university student portal project using Django, with the aim of improving academic information management and student services.</li>
+<li><b>Web Development:</b> Gained practical experience in designing and developing web-based applications.</li>
+<li><b>Database Management:</b> Developed foundational skills in database design and management using MySQL.</li>
+<li><b>Problem-Solving:</b> Applied programming and analytical skills to identify and solve technical challenges.</li>
+<li><b>Independent Project Development:</b> Demonstrated creativity, self-motivation, and the ability to work independently on IT projects.</li>
+</ol>
+<h3>Certifications and Professional Development</h3>
+<p>I am currently working towards expanding my professional qualifications and technical competencies in Information Technology.</p>
+<p>My areas of professional development include:</p>
+<ul><li>Python Programming</li><li>Web Development</li><li>Database Management and MySQL</li><li>Artificial Intelligence</li><li>Cybersecurity Fundamentals</li><li>Computer Networking</li></ul>
+<p><b>Certification Status:</b> Currently pursuing professional IT training and certifications.</p>
+<p>I am committed to continuous learning, professional growth, and acquiring industry-recognised certifications that will strengthen my competence in the technology industry.</p>
+</section>
+<section id="experience"><h2>07. Experience</h2>
+<h3>IT Project Development Experience</h3>
+<p><b>Independent IT Student Developer</b><br>2026 - Present</p>
+<ul>
+<li>Designed and developed a University Student Portal as an independent project.</li>
+<li>Worked on planning and developing the portal using Django and MySQL.</li>
+<li>Explored user authentication and secure login functionality.</li>
+<li>Designed student and administrator dashboard interfaces.</li>
+<li>Developed an understanding of database management and web application development.</li>
+<li>Practised troubleshooting, debugging, and solving technical problems.</li>
+<li>Improved my programming, system design, and project management skills through practical development.</li>
+</ul>
+</section>
+<section id="contact-me"><h2>08. Contact Me</h2>
+<p>I am always open to opportunities, collaborations, internships, and professional networking. Feel free to reach out to me through the following channels.</p>
+<p><b>Name:</b> Quinton Wafula</p>
+<p><b>Email:</b> <a href="mailto:qwintonwafula@gmail.com">qwintonwafula@gmail.com</a></p>
+<p><b>Location:</b> Kitale, Kenya</p>
+<p><b>GitHub:</b> <a href="https://github.com/Quinton-1234" target="_blank">github.com/Quinton-1234</a></p>
+<h3>Get In Touch</h3>
+<p>Have a project, opportunity, or question? I would be happy to hear from you. Let's connect and explore how technology can create meaningful solutions.</p>
+</section>
+</body></html>
