@@ -45,10 +45,19 @@ section{margin:8px;padding:14px}
 header p{max-width:760px;margin:10px auto;padding:0 8px}
 nav{scrollbar-width:none}
 nav::-webkit-scrollbar{display:none}
+
+.menu-btn{display:none}
+@media(max-width:700px){
+nav{white-space:normal;overflow:visible;padding:8px 6px}
+.menu-btn{display:block;background:none;border:0;color:white;font-size:18px;font-weight:bold;padding:6px 10px;cursor:pointer}
+.nav-links{display:none;padding:6px 0}
+.nav-links.open{display:block}
+.nav-links a{display:block;padding:11px 14px;margin:0;font-size:15px;border-top:1px solid rgba(255,255,255,.12)}
+}
 </style></head><body>
-<nav>
+<nav><button class="menu-btn" onclick="toggleMenu()">☰ Menu</button><div class="nav-links" id="navLinks">
 <a href="#top">Home</a><a href="#about-me">About</a><a href="#education">Education</a><a href="#technical-skills">Skills</a><a href="#projects">Projects</a><a href="#achievements-and-certifications">Achievements</a><a href="#experience">Experience</a><a href="#contact-me">Contact</a>
-</nav>
+</div></nav>
 <header id="top">
 <img src="{% static 'portfolio/quinton2.jpg' %}" alt="Quinton Wafula">
 <h1>Quinton Wafula</h1>
@@ -153,4 +162,8 @@ nav::-webkit-scrollbar{display:none}
 <h3>Get In Touch</h3>
 <p>Have a project, opportunity, or question? I would be happy to hear from you. Let's connect and explore how technology can create meaningful solutions.</p>
 </section>
+<script>
+function toggleMenu(){document.getElementById('navLinks').classList.toggle('open')}
+document.querySelectorAll('.nav-links a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('navLinks').classList.remove('open')})});
+</script>
 </body></html>
